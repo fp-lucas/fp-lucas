@@ -1,4 +1,4 @@
-# Olá, eu sou o Felipe Lucas! 👋
+# Olá, eu sou o Felipe! 👋
 
 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, buscando ativamente iniciar minha jornada profissional na área de tecnologia. Sou focado em lógica de programação, automação de processos e desenvolvimento de aplicações modernas. Estou em constante evolução e construindo uma base técnica sólida para conquistar minhas primeiras oportunidades de estágio.
 
